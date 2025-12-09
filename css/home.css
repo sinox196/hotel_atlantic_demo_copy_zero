@@ -1,0 +1,554 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Anton&family=Cookie&family=Poppins:wght@600&display=swap');
+
+:root {
+    --bg-text-shadow: 0 2px 4px rgb(13 0 77 / 8%), 0 3px 6px rgb(13 0 77 / 8%), 0 8px 16px rgb(13 0 77 / 8%);
+    --bg-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.621);
+    --bleu-marine: #000080; /* CODE COULEUR BLEU MARINE */
+}
+
+*::-webkit-scrollbar{
+    width: .4rem;
+}
+*::-webkit-scrollbar-track{
+    background: rgb(6, 6, 44);
+}
+*::-webkit-scrollbar-thumb{
+    background: #0040ff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Style spécifique pour le slogan */
+.slogan-text {
+    font-family: Garamond, serif;
+    font-size: 38px;
+    font-style: italic;
+    color: white;
+    margin-top: 5px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+/* BOUTON RESERVE NOW (Bleu Marine) */
+.cta-btn {
+    margin-top: 30px;
+    padding: 12px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 50px;
+    /* Force la couleur Bleu Marine */
+    background-color: var(--bleu-marine) !important; 
+    border: 1px solid var(--bleu-marine) !important;
+    color: white !important;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 128, 0.4);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+.cta-btn:hover {
+    background-color: #000060 !important; /* Bleu Marine plus foncé au survol */
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 128, 0.6);
+}
+
+/* Navbar */
+nav{
+    position: fixed;
+    height: 60px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    z-index: 200;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px;
+}
+
+nav ul{
+    width: auto; 
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 15px; 
+    color: var(--bleu-marine);
+    gap: 30px; 
+}
+
+ul li a{
+    text-decoration: none;
+    color: var(--bleu-marine);
+    cursor: pointer;
+    white-space: nowrap;
+    font-weight: 600;
+}
+ul li{
+    color: var(--bleu-marine);
+    text-decoration: none;
+    list-style: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li:hover::after{
+    content: "";
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: var(--bleu-marine);
+    bottom: -5px;
+    transition: ease 0.3s;
+}
+
+ul li a:hover{
+    color: var(--bleu-marine);
+}
+
+.logo {
+    height: 90%;
+    display: flex;
+    justify-content: center;
+}
+.logo .bluebirdlogo {
+    height: 100%;
+}
+
+.logo p {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    color: var(--bleu-marine);
+    text-shadow: none;
+    font-weight: 700;
+}
+
+/* FIRST SECTION */
+#firstsection{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden; 
+}
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1; 
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+#firstsection .welcomeline{
+    position: relative; 
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    animation: textFadeIn 2s ease-out 1;
+}
+
+#firstsection .welcometag{
+    font-size: 110px;
+    font-weight: bold;
+    font-family: 'Cookie', cursive;
+    letter-spacing: 2px;
+    line-height: 100px;
+    padding: 5px;
+    color: #ffffff; 
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7); 
+    text-align: center;
+}
+
+@keyframes textFadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* secondsection */
+#secondsection{
+    height: 100vh;
+}
+
+#secondsection img{
+    height: 100vh;
+    width: 100%;
+    filter: blur(20px);
+    position: absolute;
+    z-index: -2;
+}
+
+.ourroom{
+    position: relative;
+    top: 90px;
+    height: 400px;
+    width: 100%;
+}
+
+.head{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.roomselect{
+    display: flex;
+    height: 100%;
+    justify-content: space-evenly;
+}
+
+/* BOITE DES CHAMBRES (Bleu Marine) */
+.roomselect .roombox{
+    height: 100%;
+    width: 300px;
+    background-color: var(--bleu-marine); /* Applique la couleur ici */
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.roomselect .roombox:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hotelphoto{
+    height: 250px;
+    width: 100%;
+    background-color: aquamarine;
+    background-size: cover;
+}
+
+.h1{ background-image: url(../image/hotel1photo.webp); }
+.h2{ background-image: url(../image/hotel2photo.jpg); }
+.h3{ background-image: url(../image/hotel3photo.avif); }
+.h4{ background-image: url(../image/hotel4photo.jpg); }
+
+.roomdata{
+    text-align: center;
+}
+
+.roomdata h2{
+    color: rgb(207, 211, 255);
+    font-size: 30px;
+}
+
+.services{
+    display: flex;
+    justify-content: center;
+}
+
+.services i{
+    color:white;
+    margin: 7px;
+}
+
+.bookbtn{
+   margin: 10px;
+}
+
+/* guest detail panel */
+#guestdetailpanel{
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.558);
+    position: fixed;
+    z-index: 10000;
+}
+
+.logoutbtn{
+    height: 20px;
+    width: 200px;
+    background-color: rgba(216, 19, 19, 0.804);
+}
+
+/* Third section */
+#thirdsection{
+    height: 80vh;
+    width: 100%;
+}
+
+.facility{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+/* BOITE DES EQUIPEMENTS (Bleu Marine) */
+.facility .box{
+    height: 100%;
+    width: 310px;
+    border: 2px solid white;
+    background-color: var(--bleu-marine); /* Applique la couleur ici */
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
+}
+
+.facility .box:hover {
+    transform: translateY(-10px); 
+    filter: brightness(1.1);
+}
+
+.facility .box h2{
+    text-align: center;
+    position: relative;
+    top: 80%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease-in-out;
+}
+
+.facility .box:hover h2{
+    transform: translateY(-5px); 
+}
+
+.box:nth-child(1){ background-image: url(../image/swimingpool.jpg); background-size: cover; }
+.box:nth-child(2){ background-image: url(../image/spa.jpg); background-size: cover; }
+.box:nth-child(3){ background-image: url(../image/food.jpg); background-size: cover; }
+.box:nth-child(4){ background-image: url(../image/gym.jpg); background-size: cover; }
+.box:nth-child(5){ background-image: url(../image/heli.jpg); background-size: cover; }
+
+#contactus{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:0 100px;
+}
+
+#contactus .social{
+    width: 200px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#contactus i{
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+#contactus .createdby{
+    color: white;
+}
+
+/* History Section */
+#historysection {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.history-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    background: white;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.history-text-col {
+    flex: 1;
+    min-width: 300px;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+    background-image: linear-gradient(to bottom right, #ffffff, #fdfbf7); 
+}
+
+.history-title {
+    font-family: 'Garamond', serif;
+    font-size: 48px;
+    color: var(--bleu-marine);
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.history-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--bleu-marine);
+    margin-top: 10px;
+}
+
+.history-content {
+    font-family: 'Garamond', serif;
+    font-style: italic;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+}
+
+.history-image-col {
+    flex: 1;
+    min-width: 300px;
+    position: relative;
+    overflow: hidden;
+    min-height: 500px;
+    background-color: #000;
+}
+
+.history-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: fadeAnimation 20s infinite;
+    transition: transform 10s ease;
+}
+
+.history-image-col:hover .history-slide {
+    transform: scale(1.05);
+}
+
+@keyframes fadeAnimation {
+    0% { opacity: 0; }
+    5% { opacity: 1; }
+    25% { opacity: 1; }
+    30% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+.history-slide:nth-child(1) { animation-delay: 0s; background-image: url('../image/hotel1.jpg'); }
+.history-slide:nth-child(2) { animation-delay: 5s; background-image: url('../image/hotel2.jpg'); }
+.history-slide:nth-child(3) { animation-delay: 10s; background-image: url('../image/hotel3.jpg'); }
+.history-slide:nth-child(4) { animation-delay: 15s; background-image: url('../image/hotel4.jpg'); }
+
+/* responsive stuff */
+@media(max-width: 30rem){
+    nav{
+        justify-content: center;
+        position: relative;
+        background-color: #96a8f88c;
+    }
+    nav ul{
+        display: none;
+    }
+    #firstsection{
+        height: 50vh;
+        text-align: center;
+    }
+    #bg-video {
+        height: 50vh;
+    }
+    #firstsection .welcomeline{
+        height: 50vh;
+    }
+    #firstsection .welcometag{
+        text-align: center;
+        font-size: 50px;
+        line-height: 60px;
+    }
+    .slogan-text {
+        font-size: 20px;
+    }
+    .cta-btn {
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+    #secondsection{
+        height: auto;
+    }
+    #secondsection{
+        height: 240vh;
+    }
+    #secondsection img{
+        display: none;
+    }
+    .ourroom{
+        top: 30px;
+        height: auto;
+    }
+    .roomselect{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .roomselect .roombox{
+        width: 75%;
+    }
+
+    #thirdsection{
+        height: 100vh;
+    }
+    .facility{
+        height: 70%;
+        flex-wrap: wrap;
+    }
+    .facility .box{
+        margin: 0;
+        padding: 0;
+        height: 55%;
+        width: 50%; 
+    }
+
+    .facility .box h2{
+        font-size: 18px;
+        flex-wrap: wrap;
+    }
+    
+    .box:nth-child(5){
+        display: none;
+    }
+
+    #contactus{
+        padding: 0 30px;
+    }
+    
+    .history-container {
+        flex-direction: column-reverse;
+    }
+    .history-image-col {
+        min-height: 300px;
+    }
+    .history-text-col {
+        padding: 30px;
+    }
+    .history-title {
+        font-size: 32px;
+    }
+    .history-content {
+        font-size: 18px;
+    }
+}
